@@ -16,3 +16,9 @@ _To be added (Issue #2)_
 ## Benefits
 _To be added (Issue #2)_
  main
+ 
+## Project Benefits
+
+- Students can find and register for events more easily.
+- Organizers can manage available places and registration lists in one place.
+- Less manual work and fewer registration mistakes.
