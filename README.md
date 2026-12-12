@@ -11,7 +11,9 @@ A cloud-based system would let students view events and register online from any
 - A simple list page showing upcoming events
 
 ## Target Users
-_To be added (Issue #2)_
+- University students who want to join events
+- Event organizers and student clubs
+- Faculty staff who manage campus activities
 
 ## Benefits
 _To be added (Issue #2)_
