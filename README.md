@@ -1,18 +1,14 @@
-# Cloud-Campus-EventRegisteration
- feature/problem-statement
-A GitHub practice project: a cloud idea for improving a university activity
-
-## Problem Statement
-Students often miss university events and workshops because information is shared across different channels. Manual registration is slow, and it is hard to know how many places are still available.
-A cloud-based system would let students view events and register online from anywhere, while organizers manage registrations in one place.
-
 # Campus Event Registration
 
 ## Problem
-_To be added (Issue #1)_
+Students often miss university events and workshops because information is shared across different channels. Manual registration is slow, and it is hard to know how many places are still available.
+A cloud-based system would let students view events and register online from anywhere, while organizers manage registrations in one place.
 
 ## Proposed Idea
-_To be added (Issue #1)_
+- A cloud-hosted online form where students register for campus events
+- A shared cloud spreadsheet that automatically collects registrations
+- Automatic confirmation email sent to each registered student
+- A simple list page showing upcoming events
 
 ## Target Users
 _To be added (Issue #2)_
